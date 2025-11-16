@@ -1,0 +1,8 @@
+
+name: UltimateStressPlugin
+version: 1.0
+main: me.test.ultimate.UltimateStressPlugin
+api-version: 1.21
+commands:
+  ustress:
+    description: Ultimate stress testing tool
